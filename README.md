@@ -125,6 +125,33 @@ Mathlib v4.36.0
 
 A single file can be checked with `lake env lean ErdosFormalization/Erdos647/Gate.lean`.
 
+### Last full verification
+
+Run on Windows 11, i7-14650HX, 32 GB RAM, Mathlib oleans prebuilt:
+
+```
+modules: 9
+theorems/lemmas: 67
+definitions:     9
+sorries: 0
+
+building (sequential)...
+  OK   ErdosFormalization.Erdos23.N3Half               113s
+  OK   ErdosFormalization.Erdos23.Sharp                108s
+  OK   ErdosFormalization.Erdos307                      80s
+  OK   ErdosFormalization.Erdos366                     114s
+  OK   ErdosFormalization.Erdos647.Gate                 34s
+  OK   ErdosFormalization.Erdos647.Pricing             106s
+  OK   ErdosFormalization.Erdos647.Skeleton            122s
+  OK   ErdosFormalization.Erdos850                      88s
+  OK   ErdosFormalization.Ramsey.R33                   139s
+
+OK: 9 modules compile, zero sorry.
+```
+
+`verify.ps1` reproduces this: it counts theorems, scans for `sorry` outside comments,
+then builds every module one at a time.
+
 ### Note on the module system
 
 Every file starts with `module` and uses `public import Mathlib`. Lean 4.36's module
