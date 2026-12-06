@@ -1,0 +1,15 @@
+name = "erdos-formalization"
+version = "0.1.0"
+defaultTargets = ["ErdosFormalization"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+# 编译 ErdosFormalization/ 下的全部子模块。
+# 刻意不设根文件：Erdos23/N3Half.lean 与 Erdos23/N3Sandwich.lean
+# 各自定义了 cutSize，放进同一棵 import 树会冲突，因此保持模块互相独立。
+[[lean_lib]]
+name = "ErdosFormalization"
+globs = ["ErdosFormalization.+"]
