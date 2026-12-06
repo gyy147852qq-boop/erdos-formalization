@@ -92,7 +92,7 @@ no `decide`, no `native_decide`, no exhaustive search.
 Requires `elan` and a Mathlib-capable toolchain.
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/gyy147852qq-boop/erdos-formalization
 cd erdos-formalization
 lake exe cache get     # fetch prebuilt Mathlib oleans
 lake build
