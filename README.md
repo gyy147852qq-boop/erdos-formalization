@@ -1,11 +1,29 @@
 # Erdős Problems — Lean 4 Formalization Portfolio
 
+![Lean](https://img.shields.io/badge/Lean-4.36.0-blue)
+![Mathlib](https://img.shields.io/badge/Mathlib-v4.36.0-9cf)
+![sorry](https://img.shields.io/badge/sorry-0-brightgreen)
+
 Machine-checked proofs for several Erdős problems, written against **Mathlib**.
 Every theorem in this repository compiles with **Lean 4.36.0** and uses **zero `sorry`**.
 
 This is not a collection of textbook exercises. Each file formalizes a structural result
 that was either (a) discovered by computation first and then proved, or (b) needed to
 close a specific gap in an existing argument.
+
+## About
+
+This repository is maintained by an undergraduate in aircraft maintenance engineering who
+taught himself Lean 4 and Mathlib outside of any mathematics programme.
+
+It started from one question: can a general-purpose agent running on a single desktop
+contribute to open mathematics? The answer so far is narrow but real — not by cracking the
+famous conjectures, but by proving the structural lemmas that explain *why* a computational
+search behaves the way it does. `Erdos647/Gate.lean` is the clearest example: every computed
+staircase stopped at slot 18, and the proof says exactly why.
+
+Open to remote work on Lean 4 formalization, mathematical data annotation, and the
+evaluation of AI-generated proofs.
 
 ---
 
@@ -144,6 +162,8 @@ erdos-formalization/
 ## 中文说明
 
 这是一个 Lean 4 / Mathlib 形式化作品集，收录 9 个文件、全部零 `sorry`、全部通过内核检查。
+
+作者是飞机机电设备维修专业的本科生，Lean 4 与 Mathlib 全部自学。出发点是：一台普通桌面上的通用 agent，能不能对开放数学真的做出贡献？目前的答案是「能，但方式很窄」——不是去攻那些著名猜想，而是证明「计算搜索为什么呈现这种结构」的那类引理。#647 的闸门定理就是最典型的例子：所有算出来的阶梯都停在 18，证明给出了确切原因。
 
 内容不是教学练习，而是三类真实工作：
 
