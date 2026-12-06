@@ -4,4 +4,7 @@ build.log
 *.ilean
 .DS_Store
 Thumbs.db
+
+# CI 工作流先留在本地：推送它需要 GitHub token 的 workflow scope。
+# 授权后可用 `git add -f .github/workflows/ci.yml` 补上。
 .github/workflows/ci.yml

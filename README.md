@@ -29,7 +29,7 @@ to make it bipartite?  (`τ(G) = |E| − maxcut(G)`.)
 
 | File | Result |
 |---|---|
-| `ErdosFormalization/Erdos23/N3Half.lean` | The upper bound for `n = 3`: any graph on 15 vertices with `|E| ≤ 18` has `τ ≤ 9`. Proved via maximal cuts — the local optimality of a max cut gives `2·cut ≥ m`, hence `τ ≤ m/2`. |
+| `ErdosFormalization/Erdos23/N3Half.lean` | The upper bound for `n = 3`: any graph on 15 vertices with `\|E\| ≤ 18` has `τ ≤ 9`. Proved via maximal cuts — the local optimality of a max cut gives `2·cut ≥ m`, hence `τ ≤ m/2`. |
 | `ErdosFormalization/Erdos23/Sharp.lean` | **Sharpness for every `n`**, not just `n = 3`: proves `a₁(n−a₂) + … + a₅(n−a₁) ≤ 2n²` for `aᵢ ∈ [0,n]`, which says every cut of the `C₅` blow-up has at most `4n²` edges out of `5n²`. Proof by pushing each variable to an endpoint (affine in each variable), then checking 32 cases. Taking `n = 3` gives `τ ≥ 9`, meeting the upper bound above. |
 
 ### Erdős #307 — products of reciprocal prime sums
